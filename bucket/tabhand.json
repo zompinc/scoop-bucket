@@ -1,5 +1,5 @@
 {
-    "version": "0.2.27",
+    "version": "0.2.29",
     "description": "MCP server that lets AI agents drive your own signed-in browser, on the sites you allow",
     "homepage": "https://github.com/zompinc/tabhand",
     "license": "MIT",
@@ -9,9 +9,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zompinc/tabhand/releases/download/v0.2.27/tabhand-0.2.27-x86_64-pc-windows-msvc.zip",
-            "hash": "f8d938bc35b446dfd9b30aef90a0bfa389ff373662493f5093ca6e1feaa08aad",
-            "extract_dir": "tabhand-0.2.27-x86_64-pc-windows-msvc"
+            "url": "https://github.com/zompinc/tabhand/releases/download/v0.2.29/tabhand-0.2.29-x86_64-pc-windows-msvc.zip",
+            "hash": "05edd36cd70a1bc90ff51a4d5ede2e3f54ab0a9e7c586d388db7280cf918a68f",
+            "extract_dir": "tabhand-0.2.29-x86_64-pc-windows-msvc"
         }
     },
     "bin": "tabhand.exe",
