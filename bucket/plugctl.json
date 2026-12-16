@@ -1,0 +1,30 @@
+{
+    "version": "0.1.8-alpha",
+    "description": "Switch TP-Link Kasa smart plugs and bulbs from the command line",
+    "homepage": "https://github.com/zompinc/plugctl",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zompinc/plugctl/releases/download/v0.1.8-alpha/plugctl-0.1.8-alpha-x86_64-pc-windows-msvc.zip",
+            "hash": "da8ed41627d9ae1fb9183a84313b9d59bd5397ec87712346ff67d78d4845c206",
+            "extract_dir": "plugctl-0.1.8-alpha-x86_64-pc-windows-msvc"
+        }
+    },
+    "bin": "plugctl.exe",
+    "checkver": {
+        "url": "https://api.github.com/repos/zompinc/plugctl/releases",
+        "jsonpath": "$[0].tag_name",
+        "regex": "v([\\d.]+(?:-[\\w.]+)?)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/zompinc/plugctl/releases/download/v$version/plugctl-$version-x86_64-pc-windows-msvc.zip",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS"
+                },
+                "extract_dir": "plugctl-$version-x86_64-pc-windows-msvc"
+            }
+        }
+    }
+}

@@ -7,15 +7,17 @@
 | App | What it is |
 | --- | --- |
 | [tabhand](https://github.com/zompinc/tabhand) | MCP server that lets AI agents drive your own signed-in browser, on the sites you allow |
+| [plugctl](https://github.com/zompinc/plugctl) | Switch TP-Link Kasa smart plugs and bulbs from the command line |
 
 ## Install
 
 ```pwsh
 scoop bucket add zomp https://github.com/zompinc/scoop-bucket
 scoop install zomp/tabhand
+scoop install zomp/plugctl
 ```
 
-`scoop update tabhand` keeps it current. The Excavator workflow moves each manifest to its app's newest release every four hours.
+`scoop update <app>` keeps it current. The Excavator workflow moves each manifest to its app's newest release every four hours.
 
 ## Contributing
 
