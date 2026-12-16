@@ -1,0 +1,34 @@
+{
+    "version": "0.2.42",
+    "description": "MCP server that lets AI agents drive your own signed-in browser, on the sites you allow",
+    "homepage": "https://github.com/zompinc/tabdeputy",
+    "license": "MIT",
+    "notes": [
+        "tabdeputy is registered with your browsers. Add the extension and your MCP client:",
+        "https://github.com/zompinc/tabdeputy#install-from-a-release"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zompinc/tabdeputy/releases/download/v0.2.42/tabdeputy-0.2.42-x86_64-pc-windows-msvc.zip",
+            "hash": "54be2934c73d11670db3ed6f36b67c141bccfd17b0c5afdf8c214d04c0e22476",
+            "extract_dir": "tabdeputy-0.2.42-x86_64-pc-windows-msvc"
+        }
+    },
+    "bin": "tabdeputy.exe",
+    "post_install": "& \"$dir\\tabdeputy.exe\" install --managed-by scoop",
+    "pre_uninstall": "& \"$dir\\tabdeputy.exe\" uninstall",
+    "checkver": {
+        "github": "https://github.com/zompinc/tabdeputy"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/zompinc/tabdeputy/releases/download/v$version/tabdeputy-$version-x86_64-pc-windows-msvc.zip",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS"
+                },
+                "extract_dir": "tabdeputy-$version-x86_64-pc-windows-msvc"
+            }
+        }
+    }
+}
